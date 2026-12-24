@@ -1,0 +1,11 @@
+1. Reading with 95% CI and p-value:
+- The 95% confidence interval is (-9.17%, -6.95%), which does not include zero. This indicates a statistically significant difference between the control and treatment groups.
+- Since the confidence interval is entirely negative, the treatment group's conversion rate is approximately 6.95 to 9.17 percentage points lower than the control group's conversion rate.
+- The p-value is approximately 0 (below 0.05), so we reject the null hypothesis. Therefore, the new checkout experience performs significantly worse than the existing checkout experience in terms of conversion rate.
+- The results suggest that the new checkout should not be launched in its current form without further investigation and improvement.
+
+2. Comparing to Step 2: 
+- The company performed Random Assignment 50:50 in each segment.
+- Clients were randomly assigned to Control and Treatment.
+- The proportion of New and Returning customers between the two groups is balanced.
+- Same with Mobile and Desktop.
